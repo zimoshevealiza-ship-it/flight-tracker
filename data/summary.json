@@ -1,0 +1,1 @@
+{"offers": 132106, "observations": 378093, "events_24h": 275, "airlines": 40, "last_run": {"id": 642, "started_at": "2026-12-19 22:12:43", "finished_at": "2026-12-19 22:14:34", "requests": 50, "offers": 0, "events": 0, "errors": "[]"}, "demo": false, "origin": "TLV", "currency": "USD", "interval": 60}
